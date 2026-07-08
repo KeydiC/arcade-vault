@@ -10,14 +10,10 @@ This project uses **Next.js 16.2.10** with **React 19** and **Tailwind CSS v4**.
 
 ## Commands
 
-```bash
-npm run dev     # start dev server (default http://localhost:3000)
-npm run build   # production build
-npm run start   # serve the production build
-npm run lint    # eslint (flat config, eslint-config-next core-web-vitals + typescript)
-```
+## Skills
+// Usa siempre /frontend-design para diseñar la interfaz de usuario.
 
-There is no test runner configured yet.
+
 
 ## Project state
 
